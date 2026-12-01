@@ -16,7 +16,7 @@ dev = [
   "yamllint==1.38.0",
 ]
 test = [
-  "hypothesis==6.170.17",
+  "hypothesis==6.170.23",
   "pytest-homeassistant-custom-component==0.13.316",
 ]
 
